@@ -17,5 +17,5 @@ jobs:
         working-directory: src
       - uses: actions/upload-artifact@v4
         with:
-          name: innox-studio-debug-apk
+          name: wanox-cuts-debug-apk
           path: src/app/build/outputs/apk/debug/*.apk
